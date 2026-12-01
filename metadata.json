@@ -1,0 +1,6 @@
+{
+  "name": "RESQVISION AI",
+  "description": "Agentic disaster assessment and emergency response platform combining satellite/UAV imagery, deterministic computer vision and georeferencing, geospatial analysis, five cooperating AI agents, and the bilingual RESQ AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
